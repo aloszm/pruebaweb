@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Servicios de Victory Digital Agency - Sitios web corporativos, e-commerce, landing pages, portafolios creativos y más. Soluciones digitales profesionales.">
+    <meta name="keywords" content="servicios web, diseño web, desarrollo web, e-commerce, landing pages, sitios corporativos">
+    <title>Servicios - Victory Digital Agency</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- TailwindCSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary-bg': '#0F0F1A',
+                        'secondary-bg': '#1A1A2E',
+                        'accent-cyan': '#00F0FF',
+                        'accent-yellow': '#FFE500',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-inter bg-primary-bg text-white">
+    
+    <!-- Navigation -->
+    <div data-component="navbar"></div>
+    
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center relative overflow-hidden pt-16">
+        <div class="absolute inset-0 bg-gradient-to-br from-[#0F0F1A] via-[#1A1A2E] to-[#0F0F1A]"></div>
+        <div class="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-[#7F00FF]/20 to-[#E100FF]/20 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 right-10 w-96 h-96 bg-gradient-to-r from-[#F7971E]/20 to-[#FFD200]/20 rounded-full blur-3xl"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <div data-aos="fade-up" data-aos-duration="1000">
+                <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold mb-6">
+                    Nuestros
+                    <span class="bg-gradient-to-r from-[#7F00FF] to-[#E100FF] bg-clip-text text-transparent">
+                        Servicios
+                    </span>
+                </h1>
+                
+                <p class="text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto">
+                    Soluciones digitales completas para impulsar tu presencia online y hacer crecer tu negocio.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="contact.html" class="bg-gradient-to-r from-[#7F00FF] to-[#E100FF] text-white px-8 py-4 rounded-full font-semibold text-lg hover:shadow-lg hover:shadow-[#7F00FF]/25 transition-all duration-300 transform hover:scale-105">
+                        Solicitar Cotización
+                    </a>
+                    <a href="#services-grid" class="border-2 border-[#00F0FF] text-[#00F0FF] px-8 py-4 rounded-full font-semibold text-lg hover:bg-[#00F0FF] hover:text-[#0F0F1A] transition-all duration-300 transform hover:scale-105">
+                        Ver Servicios
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Services Grid -->
+    <section class="py-20 bg-gradient-to-b from-[#0F0F1A] to-[#1A1A2E]" id="services-grid">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-5xl font-bold mb-6">
+                    El Paquete Perfecto
+                    <span class="bg-gradient-to-r from-[#00C9FF] to-[#92FE9D] bg-clip-text text-transparent">
+                        para tu Etapa de Crecimiento
+                    </span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Ya sea que estés lanzando tu primera idea, buscando atraer más clientes o necesites optimizar un proceso de negocio, tenemos una solución clara y probada para ti.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="services-container">
+                <!-- Services will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+    
+    <!-- Process Section -->
+    <section class="py-20 bg-[#0F0F1A]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-5xl font-bold mb-6">
+                    Nuestro
+                    <span class="bg-gradient-to-r from-[#F7971E] to-[#FFD200] bg-clip-text text-transparent">
+                        Proceso
+                    </span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Un enfoque estructurado que garantiza resultados excepcionales en cada proyecto.
+                </p>
+                <p class="text-lg text-gray-400 max-w-3xl mx-auto mt-4 italic">
+                    "Nuestro flujo de trabajo es <span class="text-accent-cyan font-semibold">impulsado por IA, supervisado por humanos</span>, garantizando una entrega rápida sin sacrificar la calidad artesanal."
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-gradient-to-r from-[#7F00FF] to-[#E100FF] rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4">
+                        1
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Consulta</h3>
+                    <p class="text-gray-400">
+                        Analizamos tus necesidades y objetivos para crear la estrategia perfecta.
+                    </p>
+                </div>
+                
+                <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-gradient-to-r from-[#00C9FF] to-[#92FE9D] rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4">
+                        2
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Diseño</h3>
+                    <p class="text-gray-400">
+                        Creamos prototipos y diseños que reflejan tu marca y atraen a tu audiencia.
+                    </p>
+                </div>
+                
+                <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-gradient-to-r from-[#F7971E] to-[#FFD200] rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4">
+                        3
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Desarrollo</h3>
+                    <p class="text-gray-400">
+                        Convertimos el diseño en un sitio web funcional, rápido y optimizado.
+                    </p>
+                </div>
+                
+                <div class="text-center" data-aos="fade-up" data-aos-delay="400">
+                    <div class="w-16 h-16 bg-gradient-to-r from-[#FF6B6B] to-[#4ECDC4] rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4">
+                        4
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Lanzamiento</h3>
+                    <p class="text-gray-400">
+                        Publicamos tu sitio y te brindamos soporte continuo para su éxito.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Technologies Section -->
+    <section class="py-20 bg-gradient-to-b from-[#1A1A2E] to-[#0F0F1A]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-5xl font-bold mb-6">
+                    Nuestras Herramientas
+                    <span class="bg-gradient-to-r from-[#00F0FF] to-[#FFE500] bg-clip-text text-transparent">
+                        para el Éxito
+                    </span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Utilizamos un stack tecnológico moderno, ligero y eficiente, enfocado en entregar sitios web ultra rápidos, seguros y de fácil mantenimiento.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8">
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-gradient-to-r from-[#F7971E]/20 to-[#F7971E]/40 rounded-lg flex items-center justify-center mx-auto mb-3">
+                        <span class="text-3xl">📄</span>
+                    </div>
+                    <p class="text-sm text-gray-400">HTML5 Semántico</p>
+                </div>
+                
+                <div class="text-center" data-aos="fade-up" data-aos-delay="150">
+                    <div class="w-16 h-16 bg-gradient-to-r from-[#38B2AC]/20 to-[#38B2AC]/40 rounded-lg flex items-center justify-center mx-auto mb-3">
+                        <span class="text-3xl">🎨</span>
+                    </div>
+                    <p class="text-sm text-gray-400">TailwindCSS</p>
+                </div>
+                
+                <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-gradient-to-r from-[#F7DF1E]/20 to-[#F7DF1E]/40 rounded-lg flex items-center justify-center mx-auto mb-3">
+                        <span class="text-3xl">⚡</span>
+                    </div>
+                    <p class="text-sm text-gray-400">JavaScript Moderno</p>
+                </div>
+                
+                <div class="text-center" data-aos="fade-up" data-aos-delay="250">
+                    <div class="w-16 h-16 bg-gradient-to-r from-[#7F00FF]/20 to-[#E100FF]/20 rounded-lg flex items-center justify-center mx-auto mb-3">
+                        <span class="text-3xl">🤖</span>
+                    </div>
+                    <p class="text-sm text-gray-400">Asistentes de IA</p>
+                </div>
+                
+                <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-gradient-to-r from-[#00F0FF]/20 to-[#FFE500]/20 rounded-lg flex items-center justify-center mx-auto mb-3">
+                        <span class="text-3xl">👨‍💻</span>
+                    </div>
+                    <p class="text-sm text-gray-400">Supervisión Humana</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FAQ Section -->
+    <section class="py-20 bg-[#0F0F1A]">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-5xl font-bold mb-6">
+                    Preguntas
+                    <span class="bg-gradient-to-r from-[#7F00FF] to-[#E100FF] bg-clip-text text-transparent">
+                        Frecuentes
+                    </span>
+                </h2>
+                <p class="text-xl text-gray-300">
+                    Resolvemos las dudas más comunes sobre nuestros servicios.
+                </p>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="card" data-aos="fade-up" data-aos-delay="100">
+                    <button class="faq-button w-full text-left flex justify-between items-center p-6" onclick="toggleFAQ(this)">
+                        <h3 class="text-lg font-semibold">¿Cuánto tiempo toma desarrollar un sitio web?</h3>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6">
+                        <p class="text-gray-400">
+                            El tiempo de desarrollo varía según la complejidad del proyecto. Un sitio web básico puede tomar 1-2 semanas, mientras que proyectos más complejos como e-commerce pueden requerir 3-6 semanas.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="card" data-aos="fade-up" data-aos-delay="200">
+                    <button class="faq-button w-full text-left flex justify-between items-center p-6" onclick="toggleFAQ(this)">
+                        <h3 class="text-lg font-semibold">¿Incluyen el hosting y dominio?</h3>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6">
+                        <p class="text-gray-400">
+                            Te ayudamos con la configuración del hosting y dominio. Podemos recomendarte las mejores opciones según tu presupuesto y necesidades, o trabajar con tu proveedor actual.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="card" data-aos="fade-up" data-aos-delay="300">
+                    <button class="faq-button w-full text-left flex justify-between items-center p-6" onclick="toggleFAQ(this)">
+                        <h3 class="text-lg font-semibold">¿Ofrecen mantenimiento después del lanzamiento?</h3>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6">
+                        <p class="text-gray-400">
+                            Sí, ofrecemos planes de mantenimiento que incluyen actualizaciones de seguridad, backups, monitoreo y soporte técnico continuo para mantener tu sitio web funcionando perfectamente.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="card" data-aos="fade-up" data-aos-delay="400">
+                    <button class="faq-button w-full text-left flex justify-between items-center p-6" onclick="toggleFAQ(this)">
+                        <h3 class="text-lg font-semibold">¿Los sitios web son responsive?</h3>
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6">
+                        <p class="text-gray-400">
+                            Absolutamente. Todos nuestros sitios web están optimizados para funcionar perfectamente en dispositivos móviles, tablets y computadoras de escritorio.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Section -->
+    <div data-component="cta"></div>
+    
+    <!-- Footer -->
+    <div data-component="footer"></div>
+    
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js" defer></script>
+</body>
+</html>

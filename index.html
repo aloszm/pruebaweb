@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Victory Digital Agency - Creamos sitios web profesionales para emprendedores y profesionales independientes. Diseño moderno, responsivo y optimizado para conversión.">
+    <meta name="keywords"
+        content="diseño web, desarrollo web, sitios web profesionales, e-commerce, landing pages, agencia digital">
+    <meta name="author" content="Victory Digital Agency">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Victory Digital Agency - Sitios Web Profesionales">
+    <meta property="og:description"
+        content="Transformamos ideas en experiencias digitales excepcionales. Sitios web que impulsan el crecimiento de tu negocio.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://victory-agency.com">
+    <meta property="og:image" content="https://victory-agency.com/assets/img/og-image.jpg">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Victory Digital Agency - Sitios Web Profesionales">
+    <meta name="twitter:description" content="Transformamos ideas en experiencias digitales excepcionales.">
+    <meta name="twitter:image" content="https://victory-agency.com/assets/img/twitter-card.jpg">
+
+    <title>Victory Digital Agency - Sitios Web Profesionales</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- TailwindCSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary-bg': '#0F0F1A',
+                        'secondary-bg': '#1A1A2E',
+                        'accent-cyan': '#00F0FF',
+                        'accent-yellow': '#FFE500',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-inter bg-primary-bg text-white">
+
+    <!-- Navigation -->
+    <div data-component="navbar"></div>
+
+    <!-- Hero Section -->
+    <section class="hero-section min-h-screen flex items-center justify-center relative overflow-hidden pt-16">
+        <!-- Background Elements -->
+        <div class="absolute inset-0 bg-gradient-to-br from-[#0F0F1A] via-[#1A1A2E] to-[#0F0F1A]"></div>
+
+        <div
+            class="absolute bottom-20 right-10 w-96 h-96 bg-gradient-to-r from-[#00C9FF]/20 to-[#92FE9D]/20 rounded-full blur-3xl">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <div data-aos="fade-up" data-aos-duration="1000">
+                <h1 class="hero-title text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
+                    La Solución Digital que tu<br>
+                    <span id="typed-target"
+                        class="bg-gradient-to-r from-[#00F0FF] to-[#FFE500] bg-clip-text text-transparent">
+                        Proyecto
+                    </span>
+                    <br>necesita para Crecer.
+                </h1>
+
+                <p class="hero-subtitle text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto">
+                    Transformamos ideas en experiencias digitales excepcionales. Diseños modernos, responsivos y
+                    optimizados para conversión.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
+                    <a href="contact.html"
+                        class="bg-gradient-to-r from-[#00F0FF] to-[#FFE500] text-[#0F0F1A] px-8 py-4 rounded-full font-semibold text-lg hover:shadow-lg hover:shadow-[#00F0FF]/25 transition-all duration-300 transform hover:scale-105">
+                        Iniciar Mi Proyecto
+                    </a>
+                    <a href="services.html"
+                        class="border-2 border-[#00F0FF] text-[#00F0FF] px-8 py-4 rounded-full font-semibold text-lg hover:bg-[#00F0FF] hover:text-[#0F0F1A] transition-all duration-300 transform hover:scale-105">
+                        Ver Servicios
+                    </a>
+                </div>
+
+                <!-- Stats -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                        <div class="text-4xl font-bold text-[#00F0FF] mb-2" data-counter="500">0+</div>
+                        <div class="text-gray-400">Proyectos Completados</div>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="400">
+                        <div class="text-4xl font-bold text-[#FFE500] mb-2" data-counter="98">0%</div>
+                        <div class="text-gray-400">Clientes Satisfechos</div>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="600">
+                        <div class="text-4xl font-bold text-[#00F0FF] mb-2">24/7</div>
+                        <div class="text-gray-400">Soporte Técnico</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-20 bg-gradient-to-b from-[#0F0F1A] to-[#1A1A2E]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-5xl font-bold mb-6">
+                    Nuestros
+                    <span class="bg-gradient-to-r from-[#7F00FF] to-[#E100FF] bg-clip-text text-transparent">
+                        Servicios
+                    </span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Ofrecemos soluciones digitales completas para impulsar tu presencia online y hacer crecer tu
+                    negocio.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="services-grid">
+                <!-- Services will be loaded dynamically -->
+            </div>
+
+            <div class="text-center mt-12" data-aos="fade-up">
+                <a href="services.html"
+                    class="bg-gradient-to-r from-[#7F00FF] to-[#E100FF] text-white px-8 py-4 rounded-full font-semibold text-lg hover:shadow-lg hover:shadow-[#7F00FF]/25 transition-all duration-300 transform hover:scale-105">
+                    Ver Todos los Servicios
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio/Gallery Section -->
+    <section class="py-20 bg-[#0F0F1A]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-5xl font-bold mb-6">
+                    Proyectos
+                    <span class="bg-gradient-to-r from-[#00C9FF] to-[#92FE9D] bg-clip-text text-transparent">
+                        Destacados
+                    </span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Algunos de nuestros trabajos más recientes que demuestran nuestra experiencia y creatividad.
+                </p>
+            </div>
+
+            <!-- Swiper -->
+            <div class="swiper portfolio-swiper" data-aos="fade-up" data-aos-delay="200">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="card hover-lift">
+                            <div
+                                class="aspect-video bg-gradient-to-br from-[#7F00FF]/20 to-[#E100FF]/20 rounded-lg mb-4 flex items-center justify-center">
+                                <div class="text-6xl">🏢</div>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-2">Sitio Corporativo</h3>
+                            <p class="text-gray-400 mb-4">Diseño profesional para empresa de consultoría</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-[#7F00FF]/20 text-[#E100FF] rounded-full text-sm">React</span>
+                                <span
+                                    class="px-3 py-1 bg-[#00C9FF]/20 text-[#92FE9D] rounded-full text-sm">TailwindCSS</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card hover-lift">
+                            <div
+                                class="aspect-video bg-gradient-to-br from-[#00C9FF]/20 to-[#92FE9D]/20 rounded-lg mb-4 flex items-center justify-center">
+                                <div class="text-6xl">🛒</div>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-2">E-commerce</h3>
+                            <p class="text-gray-400 mb-4">Tienda online con sistema de pagos integrado</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span
+                                    class="px-3 py-1 bg-[#7F00FF]/20 text-[#E100FF] rounded-full text-sm">Shopify</span>
+                                <span
+                                    class="px-3 py-1 bg-[#F7971E]/20 text-[#FFD200] rounded-full text-sm">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card hover-lift">
+                            <div
+                                class="aspect-video bg-gradient-to-br from-[#F7971E]/20 to-[#FFD200]/20 rounded-lg mb-4 flex items-center justify-center">
+                                <div class="text-6xl">🎯</div>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-2">Landing Page</h3>
+                            <p class="text-gray-400 mb-4">Página optimizada para campaña de marketing</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-[#00C9FF]/20 text-[#92FE9D] rounded-full text-sm">HTML5</span>
+                                <span class="px-3 py-1 bg-[#7F00FF]/20 text-[#E100FF] rounded-full text-sm">CSS3</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="card hover-lift">
+                            <div
+                                class="aspect-video bg-gradient-to-br from-[#FF6B6B]/20 to-[#4ECDC4]/20 rounded-lg mb-4 flex items-center justify-center">
+                                <div class="text-6xl">🎨</div>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-2">Portafolio Creativo</h3>
+                            <p class="text-gray-400 mb-4">Sitio web para fotógrafo profesional</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span
+                                    class="px-3 py-1 bg-[#F7971E]/20 text-[#FFD200] rounded-full text-sm">Vue.js</span>
+                                <span class="px-3 py-1 bg-[#00C9FF]/20 text-[#92FE9D] rounded-full text-sm">GSAP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-gradient-to-b from-[#1A1A2E] to-[#0F0F1A]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-5xl font-bold mb-6">
+                    Lo que Dicen
+                    <span class="bg-gradient-to-r from-[#FFE500] to-[#00F0FF] bg-clip-text text-transparent">
+                        Nuestros Clientes
+                    </span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    La satisfacción de nuestros clientes es nuestra mayor recompensa.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <div
+                            class="w-12 h-12 bg-gradient-to-r from-[#7F00FF] to-[#E100FF] rounded-full flex items-center justify-center text-white font-bold">
+                            M
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-semibold">María González</h4>
+                            <p class="text-gray-400 text-sm">CEO, Consultora Legal</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        "Victory transformó completamente mi presencia online. El sitio web que crearon superó todas mis
+                        expectativas y ha aumentado significativamente mis consultas."
+                    </p>
+                    <div class="flex text-[#FFE500]">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                </div>
+
+                <div class="card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <div
+                            class="w-12 h-12 bg-gradient-to-r from-[#00C9FF] to-[#92FE9D] rounded-full flex items-center justify-center text-white font-bold">
+                            C
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-semibold">Carlos Ruiz</h4>
+                            <p class="text-gray-400 text-sm">Fundador, E-commerce</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        "La tienda online que desarrollaron ha sido clave para el crecimiento de mi negocio.
+                        Profesionales, creativos y siempre disponibles para ayudar."
+                    </p>
+                    <div class="flex text-[#FFE500]">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                </div>
+
+                <div class="card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex items-center mb-4">
+                        <div
+                            class="w-12 h-12 bg-gradient-to-r from-[#F7971E] to-[#FFD200] rounded-full flex items-center justify-center text-white font-bold">
+                            A
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-semibold">Ana Martínez</h4>
+                            <p class="text-gray-400 text-sm">Fotógrafa Profesional</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        "Mi portafolio nunca se había visto tan profesional. El diseño refleja perfectamente mi estilo y
+                        ha atraído muchos clientes nuevos."
+                    </p>
+                    <div class="flex text-[#FFE500]">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-b from-[#1A1A2E] to-[#0F0F1A]">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div data-aos="fade-up">
+                <h2 class="text-3xl md:text-5xl font-bold mb-6">
+                    ¿Listo para
+                    <span class="bg-gradient-to-r from-[#00F0FF] to-[#FFE500] bg-clip-text text-transparent">
+                        Transformar
+                    </span>
+                    tu Negocio?
+                </h2>
+
+                <p class="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+                    Únete a más de 500 emprendedores que ya han transformado su presencia digital con nosotros.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="contact.html"
+                        class="bg-gradient-to-r from-[#00F0FF] to-[#FFE500] text-[#0F0F1A] px-8 py-4 rounded-full font-semibold text-lg hover:shadow-lg hover:shadow-[#00F0FF]/25 transition-all duration-300 transform hover:scale-105">
+                        Cotizar Mi Proyecto
+                    </a>
+                    <a href="tel:+15551234567"
+                        class="border-2 border-[#00F0FF] text-[#00F0FF] px-8 py-4 rounded-full font-semibold text-lg hover:bg-[#00F0FF] hover:text-[#0F0F1A] transition-all duration-300">
+                        Llamar Ahora
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div data-component="footer"></div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="assets/js/form-validation.js"></script>
+    <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>

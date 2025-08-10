@@ -1,0 +1,60 @@
+{
+  "servicios": [
+    {
+      "id": 1,
+      "titulo": "PAQUETE EMPRENDEDOR",
+      "descripcion": "La solución 'todo incluido' para lanzar tu negocio con una presencia online profesional y confiable desde el primer día.",
+      "precio": "$3,500 MXN",
+      "duracion": "1-2 semanas",
+      "caracteristicas": [
+        "Página Profesional (Landing Page)",
+        "Diseño 100% Personalizado a tu marca",
+        "Adaptado a Dispositivos Móviles",
+        "Hosting y Dominio Incluido (1 Año)",
+        "Certificado de Seguridad SSL (1 Año)",
+        "Optimización SEO Básica",
+        "Optimización para Google My Business",
+        "Integración con WhatsApp y Redes Sociales"
+      ],
+      "icono": "🚀",
+      "gradiente": "from-[#7F00FF] to-[#E100FF]"
+    },
+    {
+      "id": 2,
+      "titulo": "PAQUETE PROFESIONAL",
+      "descripcion": "Diseñado para profesionales que buscan atraer clientes activamente. Convertimos tu conocimiento en contenido que posiciona en Google.",
+      "precio": "$6,500 MXN",
+      "duracion": "2-3 semanas",
+      "caracteristicas": [
+        "Todo lo del Paquete Emprendedor",
+        "Sitio Web Multi-Página (hasta 5)",
+        "Blog Integrado y Optimizado",
+        "Servicio Anual de Contenidos (12 Publicaciones)",
+        "⭐ Optimización de Contenido con IA y para SEO",
+        "Estrategia SEO Inicial por Página",
+        "Integración con Google Analytics & Search Console"
+      ],
+      "icono": "📈",
+      "gradiente": "from-[#00C9FF] to-[#92FE9D]",
+      "popular": true
+    },
+    {
+      "id": 3,
+      "titulo": "PAQUETE EMPRESARIAL",
+      "descripcion": "La solución completa para empresas que necesitan un sitio web que trabaje para ellos, optimizando procesos y generando resultados medibles.",
+      "precio": "Desde $12,000 MXN",
+      "duracion": "3-5 semanas",
+      "caracteristicas": [
+        "Todo lo del Paquete Profesional",
+        "Servicio Anual de Contenidos Ampliado (24 Publicaciones)",
+        "Funcionalidades a Medida (Cotizadores, Reservas, etc.)",
+        "Formularios Avanzados",
+        "Integraciones con sistemas externos (CRM, etc.)",
+        "Reporte Trimestral de Rendimiento SEO",
+        "Soporte Prioritario"
+      ],
+      "icono": "⚙️",
+      "gradiente": "from-[#F7971E] to-[#FFD200]"
+    }
+  ]
+}
