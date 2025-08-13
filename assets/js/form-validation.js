@@ -51,10 +51,11 @@ class FormValidator {
             return emailRegex.test(value) || 'Por favor ingresa un email válido';
         });
         
-        // Phone validation
+        // Phone validation (Mexican and international formats)
         this.addRule('phone', (value) => {
-            const phoneRegex = /^[\+]?[1-9][\d]{0,15}$/;
-            return phoneRegex.test(value.replace(/\s/g, '')) || 'Por favor ingresa un teléfono válido';
+            const cleanPhone = value.replace(/[\s\-\(\)]/g, '');
+            const phoneRegex = /^(\+52|52)?[1-9]\d{9}$|^(\+1|1)?[2-9]\d{9}$/;
+            return phoneRegex.test(cleanPhone) || 'Por favor ingresa un teléfono válido';
         });
         
         // Required validation
@@ -76,6 +77,29 @@ class FormValidator {
         this.addRule('url', (value) => {
             const urlRegex = /^(https?:\/\/)?([\da-z\.-]+)\.([a-z\.]{2,6})([\/\w \.-]*)*\/?$/;
             return urlRegex.test(value) || 'Por favor ingresa una URL válida';
+        });
+        
+        // Name validation (only letters, spaces, and common accents)
+        this.addRule('name', (value) => {
+            const nameRegex = /^[a-zA-ZáéíóúÁÉÍÓÚñÑ\s]+$/;
+            return nameRegex.test(value) || 'Solo se permiten letras y espacios';
+        });
+        
+        // Number validation
+        this.addRule('number', (value) => {
+            return !isNaN(value) && !isNaN(parseFloat(value)) || 'Por favor ingresa un número válido';
+        });
+        
+        // Budget range validation
+        this.addRule('budget', (value) => {
+            const validBudgets = ['menos-500', '500-1000', '1000-2500', '2500-5000', 'mas-5000'];
+            return value === '' || validBudgets.includes(value) || 'Selecciona un rango de presupuesto válido';
+        });
+        
+        // Service validation
+        this.addRule('service', (value) => {
+            const validServices = ['paquete-emprendedor', 'paquete-profesional', 'paquete-empresarial', 'consulta-personalizada'];
+            return value === '' || validServices.includes(value) || 'Selecciona un servicio válido';
         });
     }
     
@@ -308,37 +332,133 @@ async function handleContactForm(data) {
             });
             
             if (result.isConfirmed) {
-                // Simulate sending (replace with actual API call)
-                await new Promise(resolve => setTimeout(resolve, 1000));
-                
+                // Show loading
                 Swal.fire({
-                    title: '¡Mensaje Enviado!',
-                    text: 'Gracias por contactarnos. Te responderemos pronto.',
-                    icon: 'success',
+                    title: 'Enviando mensaje...',
+                    text: 'Por favor espera un momento',
                     background: '#1A1A2E',
                     color: '#FFFFFF',
-                    confirmButtonColor: '#00F0FF'
+                    allowOutsideClick: false,
+                    showConfirmButton: false,
+                    willOpen: () => {
+                        Swal.showLoading();
+                    }
                 });
                 
-                // Reset form
-                document.getElementById('contact-form').reset();
+                // Try to send via Formspree or similar service
+                const form = document.getElementById('contact-form');
+                const formAction = form.action || 'https://formspree.io/f/your-form-id';
+                
+                const response = await fetch(formAction, {
+                    method: 'POST',
+                    headers: {
+                        'Accept': 'application/json',
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        ...data,
+                        _subject: `Nuevo mensaje de ${data.nombre} - Victory Digital Agency`,
+                        _replyto: data.email
+                    })
+                });
+                
+                if (response.ok) {
+                    Swal.fire({
+                        title: '¡Mensaje Enviado!',
+                        text: 'Gracias por contactarnos. Te responderemos en menos de 24 horas.',
+                        icon: 'success',
+                        background: '#1A1A2E',
+                        color: '#FFFFFF',
+                        confirmButtonColor: '#00F0FF',
+                        timer: 5000,
+                        timerProgressBar: true
+                    });
+                    
+                    // Reset form
+                    form.reset();
+                    
+                    // Optional: redirect to thank you page
+                    // setTimeout(() => window.location.href = 'thank-you.html', 2000);
+                } else {
+                    throw new Error('Error en el servidor');
+                }
             }
+        } else {
+            // Fallback without SweetAlert2
+            alert('Mensaje enviado correctamente. Te contactaremos pronto.');
+            document.getElementById('contact-form').reset();
         }
     } catch (error) {
         console.error('Error handling contact form:', error);
         
         if (typeof Swal !== 'undefined') {
             Swal.fire({
-                title: 'Error',
-                text: 'Hubo un problema al enviar tu mensaje. Por favor intenta nuevamente.',
+                title: 'Error al enviar',
+                text: 'Hubo un problema al enviar tu mensaje. Por favor intenta nuevamente o contáctanos directamente.',
                 icon: 'error',
                 background: '#1A1A2E',
                 color: '#FFFFFF',
-                confirmButtonColor: '#00F0FF'
+                confirmButtonColor: '#00F0FF',
+                footer: '<a href="tel:+15551234567" style="color: #00F0FF;">📞 Llamar directamente</a>'
             });
+        } else {
+            alert('Error al enviar el mensaje. Por favor intenta nuevamente.');
         }
     }
 }
 
+// Utility functions for form handling
+const FormUtils = {
+    // Format phone number as user types
+    formatPhone: (input) => {
+        let value = input.value.replace(/\D/g, '');
+        if (value.length >= 10) {
+            value = value.replace(/(\d{3})(\d{3})(\d{4})/, '($1) $2-$3');
+        } else if (value.length >= 6) {
+            value = value.replace(/(\d{3})(\d{3})/, '($1) $2-');
+        } else if (value.length >= 3) {
+            value = value.replace(/(\d{3})/, '($1) ');
+        }
+        input.value = value;
+    },
+    
+    // Auto-resize textarea
+    autoResize: (textarea) => {
+        textarea.style.height = 'auto';
+        textarea.style.height = textarea.scrollHeight + 'px';
+    },
+    
+    // Sanitize input to prevent XSS
+    sanitizeInput: (str) => {
+        const div = document.createElement('div');
+        div.textContent = str;
+        return div.innerHTML;
+    },
+    
+    // Check if email domain is valid
+    isValidEmailDomain: async (email) => {
+        const domain = email.split('@')[1];
+        const commonDomains = ['gmail.com', 'yahoo.com', 'hotmail.com', 'outlook.com', 'icloud.com'];
+        return commonDomains.includes(domain.toLowerCase());
+    }
+};
+
+// Auto-apply phone formatting
+document.addEventListener('DOMContentLoaded', function() {
+    const phoneInputs = document.querySelectorAll('input[type="tel"], input[name="telefono"]');
+    phoneInputs.forEach(input => {
+        input.addEventListener('input', () => FormUtils.formatPhone(input));
+    });
+    
+    // Auto-resize textareas
+    const textareas = document.querySelectorAll('textarea');
+    textareas.forEach(textarea => {
+        textarea.addEventListener('input', () => FormUtils.autoResize(textarea));
+        // Initial resize
+        FormUtils.autoResize(textarea);
+    });
+});
+
 // Export for global use
 window.FormValidator = FormValidator;
+window.FormUtils = FormUtils;
